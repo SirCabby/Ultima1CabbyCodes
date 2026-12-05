@@ -1,0 +1,18 @@
+# Copy this file to config.mk and set your local paths.
+#   cp config.mk.example config.mk
+# config.mk is gitignored, so your personal values never enter the repo.
+# Spaces in paths are fine; do not quote.
+
+# The folder holding PLAYER1.U1..PLAYER4.U1. With GOG (Heroic or Galaxy) it is
+# the game's cloud_saves folder; other copies keep the saves in the game folder.
+# Linux/Heroic example: SAVES := /home/you/Games/Heroic/Ultima 1/cloud_saves
+# Windows/GOG example:  SAVES := C:/GOG Games/Ultima 1/cloud_saves
+SAVES := /path/to/Ultima 1/cloud_saves
+
+# The game folder (the one with MAP.BIN, EGATILES.BIN and OUT.EXE). The editor
+# draws the map from it, and the tests check the built-in tables against it.
+GAME := /path/to/Ultima 1
+
+# Where `make install` puts a ready-to-run copy of the editor. Inside the save
+# folder the editor finds your saves (and the game files) by itself.
+INSTALL_DIR := $(SAVES)/u1-save-editor
